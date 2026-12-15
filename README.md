@@ -19,8 +19,6 @@ URL and no prospective operating evidence. Historical evaluation found weak Prop
 forecasts against last-price baselines; no trading or profitability claim is made.
 See the [M6 report](MILESTONE_6_REPORT.md) and [operations runbook](docs/OPERATIONS.md).
 
-The product is defined by the supplied handoff (`specifications/PROJECT_SPEC.md`),
-which is retained locally and not published here.
 Recommendations are weights; the application does not execute trades.
 
 ## Install and verify
